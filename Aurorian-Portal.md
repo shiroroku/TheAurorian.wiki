@@ -1,0 +1,1 @@
+The Aurorian Portal is made using Aurorian Portal Frame blocks placed in the **same fashion as the Nether Portal** and lit using Flint and Steel. The item used to light the portal can be changed in the config file. The portal can also be lit using two Silentwood Sticks (one in each hand) on the portal frame.

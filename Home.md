@@ -1,5 +1,7 @@
 This is the official wiki for The Aurorian Mod by Elise([elseytd](https://github.com/elseytd)/[shiroroku](https://www.curseforge.com/members/shiroroku/)).
 
+I recommend reading the Patchouli guide book since it's more organized and shows recipes/images. But this wiki will contain all the same info.
+
 ## Links: 
 [The Aurorian Discord here](https://discord.gg/8tczsgx)  
 [The Aurorian on CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-aurorian)  

@@ -1,0 +1,6 @@
+This is the official wiki for The Aurorian Mod by Elise([elseytd](https://github.com/elseytd)/[shiroroku](https://www.curseforge.com/members/shiroroku/)).
+
+## Links: 
+[The Aurorian Discord here](https://discord.gg/8tczsgx)  
+[The Aurorian on CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-aurorian)  
+[The Aurorian Patreon](https://www.patreon.com/user?u=30780067)  

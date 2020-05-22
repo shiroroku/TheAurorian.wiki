@@ -2,6 +2,7 @@
 * [Home](https://github.com/elseytd/TheAurorian/wiki)
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
 ##### Materials
+* [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean)
 * [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
 ##### Items
 * [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)

@@ -6,6 +6,8 @@ By default each tool starts out with 0/100 levels. The level raises by one every
 
 Another example: **to get an Aurorian Steel Pickaxe with Efficiency I to Efficiency V would cost a total of ~2,055 levels.**
 
+In Tinker's Construct, Aurorian Steel has the Well-Established trait.
+
 ### Material Stats:
 Harvest level: 3 (Obsidian)  
 Durability: 1500  

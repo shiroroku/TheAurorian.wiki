@@ -10,3 +10,9 @@ Armor Reduction Chest: 5
 Armor Reduction Legs: 6  
 Armor Reduction Feet: 3  
 Armor Toughness: 1  
+
+### Ore Generation:
+Ore Size: 7  
+Ore Count: 13   
+Minimum Height: 5  
+Maximum Height: 60  

@@ -8,7 +8,7 @@ The Moonlit trait for Tinker's Construct Moonstone tools also behave the same wa
 Harvest level: 2 (Diamond)  
 Durability: 250  
 Efficiency: 7.0  
-Damage: 2.5
+Damage: 2.5  
 Enchantability: 14  
 
 ### Ore Generation:

@@ -1,10 +1,11 @@
 ##### General
 * [Home](https://github.com/elseytd/TheAurorian/wiki)
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
-##### Materials
+##### Tool/Armor Materials
 * [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone)
 * [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean)
 * [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
+* [Silentwood](https://github.com/elseytd/TheAurorian/wiki/Silentwood)
 ##### Items
 * [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)

@@ -2,6 +2,7 @@
 * [Home](https://github.com/elseytd/TheAurorian/wiki)
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
 ##### Tool/Armor Materials
+* [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone)
 * [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean)
 * [Loot Tools](https://github.com/elseytd/TheAurorian/wiki/Loot-Tools-(Aurorianite-Crystalline-Umbra))

@@ -10,6 +10,8 @@
 * [Loot Tools](https://github.com/elseytd/TheAurorian/wiki/Loot-Tools-(Aurorianite-Crystalline-Umbra))
 * [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
 * [Silentwood](https://github.com/elseytd/TheAurorian/wiki/Silentwood)
+##### Enchantments
+* [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment)
 ##### Items
 * [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)

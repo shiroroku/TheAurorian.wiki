@@ -1,0 +1,3 @@
+**The Lightning Enchantment deals extra damage per armor piece the target is wearing.** The enchantment has four levels, each level increases how many armor pieces the enchant will do extra damage on. For example: with a Lightning II enchanted sword, attacking a fully armored target will do only do damage counting two pieces.
+
+By default, the damage multiplier is 0.2. This means at max, it can do an extra 0.8 damage. If you feel this is too weak there's a config option for it. **Lightning can be countered with the Lightning Resistance Enchantment** more info about that here. Leather Armor is also Lightning Resistant.

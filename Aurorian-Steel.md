@@ -9,16 +9,18 @@ Another example: **to get an Aurorian Steel Pickaxe with Efficiency I to Efficie
 In Tinker's Construct, Aurorian Steel has the Well-Established trait.
 
 ### Material Stats:
-Harvest level: 3 (Obsidian)  
-Durability: 1500  
-Efficiency: 8.5  
-Damage: 3.0  
-Enchantability: 20  
-Armor Durability: 33  
-Armor Enchantability: 10  
-Armor Reduction Head: 4  
-Armor Reduction Chest: 8  
-Armor Reduction Legs: 7  
-Armor Reduction Feet: 4  
-Armor Toughness: 2  
+| Stat | Value |
+| --- | --- |
+| Harvest level: | 3 (Obsidian) |
+| Durability: | 1500 |
+| Efficiency: | 8.5 |
+| Damage: | 3.0 |
+| Enchantability: | 20 |  
+| Armor Durability: | 33 | 
+| Armor Enchantability: | 10 |
+| Armor Reduction Head: | 4 |
+| Armor Reduction Chest: | 8 |
+| Armor Reduction Legs: | 7 |
+| Armor Reduction Feet: | 4 |
+| Armor Toughness: | 2 |
 

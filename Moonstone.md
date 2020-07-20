@@ -5,14 +5,18 @@ Moonstone is a cream colored metallic material found when mining deep in The Aur
 The Moonlit trait for Tinker's Construct Moonstone tools also behave the same way.
 
 ### Material Stats:
-Harvest level: 2 (Diamond)  
-Durability: 250  
-Efficiency: 7.0  
-Damage: 2.5  
-Enchantability: 14  
+| Stat | Value |
+| --- | --- |
+| Harvest level: | 2 (Diamond) |
+| Durability: | 250 |
+| Efficiency: | 7.0 |
+| Damage: | 2.5 |
+| Enchantability: | 14 |
 
 ### Ore Generation:
-Ore Size: 9  
-Ore Count: 2   
-Minimum Height: 5  
-Maximum Height: 30  
+| Stat | Value |
+| --- | --- |
+| Ore Size: | 9 |
+| Ore Count: | 2 |
+| Minimum Height: | 5 |
+| Maximum Height: | 30 |

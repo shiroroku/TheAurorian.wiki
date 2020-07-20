@@ -3,16 +3,20 @@ Cerulean is a light blue metal found all throughout The Aurorian. It cannot be m
 Cerulean armor is slightly better than Iron Armor.
 
 ### Material Stats:
-Armor Durability: 250  
-Armor Enchantability: 15  
-Armor Reduction Head: 3  
-Armor Reduction Chest: 5  
-Armor Reduction Legs: 6  
-Armor Reduction Feet: 3  
-Armor Toughness: 1  
+| Stat | Value |
+| --- | --- |
+| Armor Durability: | 250 |
+| Armor Enchantability: | 15 |
+| Armor Reduction Head: | 3 |
+| Armor Reduction Chest: | 5 |
+| Armor Reduction Legs: | 6 |
+| Armor Reduction Feet: | 3 |
+| Armor Toughness: | 1 |
 
 ### Ore Generation:
-Ore Size: 7  
-Ore Count: 13   
-Minimum Height: 5  
-Maximum Height: 60  
+| Stat | Value |
+| --- | --- |
+| Ore Size: | 7 |
+| Ore Count: | 13 | 
+| Minimum Height: | 5 |
+| Maximum Height: | 60 |

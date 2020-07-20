@@ -5,8 +5,10 @@ The Aurorian Stone Axe will chop down whole Silentwood Trees at a time. This onl
 The Aurorian Stone Pickaxe has a 75% chance to heal one damage when mining Aurorian Stone. This only applies to Aurorian Stone, not Aurorian Cobblestone.
 
 ### Material Stats:
-Harvest level: 1 (Iron)  
-Durability: 131  
-Efficiency: 4.5    
-Damage: 1.5  
-Enchantability: 14  
+| Stat | Value |
+| --- | --- |
+| Harvest level: | 1 (Iron) |
+| Durability: | 131 |
+| Efficiency: | 4.5 |  
+| Damage: | 1.5 |
+| Enchantability: | 14 |

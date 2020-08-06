@@ -6,5 +6,5 @@ All loot tools (Aurorianite/Crystalline/Umbra) all have the same base stats but 
 | Harvest level: | 3 (Obsidian) |
 | Durability: | 1000 |
 | Efficiency: | 8.0 |
-| Damage: | 3.0 |
+| Damage: | 3.0 (Diamond) |
 | Enchantability: | 20 |

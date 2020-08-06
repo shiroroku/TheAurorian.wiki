@@ -14,7 +14,7 @@ In Tinker's Construct, Aurorian Steel has the Well-Established trait.
 | Harvest level: | 3 (Obsidian) |
 | Durability: | 1500 |
 | Efficiency: | 8.5 |
-| Damage: | 3.0 |
+| Damage: | 3.0 (Diamond) |
 | Enchantability: | 20 |  
 | Armor Durability: | 33 | 
 | Armor Enchantability: | 10 |

@@ -17,5 +17,6 @@
 * [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 ##### Blocks
-* [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)
 * [Aurorian Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
+* [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)
+* [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper)

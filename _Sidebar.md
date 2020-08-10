@@ -20,3 +20,5 @@
 * [Aurorian Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
 * [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)
 * [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper)
+##### Other
+* [About me](https://github.com/elseytd/TheAurorian/wiki/About-me)

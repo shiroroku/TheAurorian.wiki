@@ -19,6 +19,7 @@
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 ##### Blocks
 * [Aurorian Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
+* [Moon Gem](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem)
 * [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)
 * [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper)
 ##### Other

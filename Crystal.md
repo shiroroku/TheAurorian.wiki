@@ -1,0 +1,3 @@
+Crystals can be obtained from dungeons, Crystalline Sprites, or by mining **Geode Ore**. They are used for a variety of things, most importantly key recipes and Scrapper fuel. Besides being used for crafting, Crystals can also be placed as a light source or on the Scrapper to speed up scrapping speed.
+
+When placed on top of a scrapper, it will craft twice as fast (by default). Every time an item is crafted there is a 25% chance for the Crystal to break.

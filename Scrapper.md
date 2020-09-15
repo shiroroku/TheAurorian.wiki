@@ -3,3 +3,5 @@
 For Diamond it will round down, for example:   
 `Diamond Leggings is 7 Diamonds`  
 `(7 * 6) / 9 = 4.6` Rounded down to 4 diamonds
+
+Crystals can also speed up the Scrapper, check out the [Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystal) page for more details.

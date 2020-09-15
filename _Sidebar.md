@@ -14,6 +14,7 @@
 * [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment)
 * [Lightning Resistance Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment)
 ##### Items
+* [Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystal)
 * [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 ##### Blocks

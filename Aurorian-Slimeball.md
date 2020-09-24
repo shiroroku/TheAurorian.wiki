@@ -2,4 +2,4 @@ Aurorian Slimeballs are dropped by [Aurorian Slimes](https://github.com/elseytd/
 
 ![](https://imgur.com/uAS1X0K.png)
 
-They have the `slimeball` OreDict entry, and can be used to craft [Sticky Spikers]() and [Aurorian Slime Boots.]()
+They have the `slimeball` OreDict entry, and can be used to craft [Sticky Spikers](https://github.com/elseytd/TheAurorian/wiki/Sticky-Spiker) and [Aurorian Slime Boots.](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slime-Boots)

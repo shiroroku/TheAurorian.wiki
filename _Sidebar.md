@@ -31,6 +31,7 @@
 * [Moon's Shield](https://github.com/elseytd/TheAurorian/wiki/Moon's-Shield)
 
 ##### Blocks
+* [Aurorian Furnace](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace)
 * [Aurorian Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
 * [Moon Gem](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem)
 * [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)

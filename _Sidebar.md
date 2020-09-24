@@ -3,6 +3,7 @@
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
 * [CraftTweaker](https://github.com/elseytd/TheAurorian/wiki/CraftTweaker-Integration)
 * [Boss Progression](https://github.com/elseytd/TheAurorian/wiki/Boss-Progression-Guide)
+* [Structures](https://github.com/elseytd/TheAurorian/wiki/Structures)
 ##### Tool/Armor Materials
 * [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone)

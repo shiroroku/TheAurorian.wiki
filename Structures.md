@@ -5,5 +5,5 @@ The Aurorian mod adds a couple new structures to find in its dimension, each wit
 # These mini-crypts
 ![](https://imgur.com/vl74ZUN.png)
 
-# And these Darkstone Houses
+# And these Umbra Towers
 ![](https://imgur.com/FCsQawM.png)

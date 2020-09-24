@@ -1,12 +1,18 @@
-Aurorian Steel is a purple/pink metal forged from all other Aurorian Metals and is the strongest set of Aurorian Tools. It's **special ability is to level up enchantments** it has been enchanted with. For example: once a Aurorian Steel Sword with Sharpness I levels up, it will upgrade to an Aurorian Steel Sword with Sharpness II.
+Aurorian Steel is an [amalgamation of all the other materials](https://imgur.com/QToNoF7), and is the strongest one available. As with all materials, it can be [tweaked in the mod config]()
 
-By default each tool starts out with 0/100 levels. The level raises by one every time the item is damaged. **When the level reaches 100/100 it will level up the first enchantment it can find**. If no enchantment is found or the enchantments are at their max, the items level will stay at max.
+It has the **unique ability** to level up any enchantments placed on it, with an "XP bar" that increases as the item gets damaged:
 
-**Every time an enchantment is leveled up, the cost for the Aurorian Steel item to do it again is multiplied by 1.75.** This means our sword we talked about earlier will cost 175 levels to turn Sharpness II to Sharpness III, and 306 for Sharpness IV after that and so on. 
+![](https://imgur.com/bfFegH4.png)
 
-Another example: **to get an Aurorian Steel Pickaxe with Efficiency I to Efficiency V would cost a total of ~2,055 levels.**
+**Every time an enchantment is leveled up, the "XP cost" is multiplied by 1.75.**
 
-In Tinker's Construct, Aurorian Steel has the Well-Established trait.
+This means the pickaxe in the above screenshot will cost 175 "XP" to turn Efficiency II to Efficiency III, instead of the default 100.
+
+And to get the pickaxe to Efficiency V would cost ~2,055 "XP" total.
+
+## Tinker's Compatability
+
+In Tinker's Construct, Aurorian Steel has the Well-Established (Increases XP gain when the tool is used) and Aurorian Empowered (Tool is stronger when in the Aurorian) traits.
 
 ### Material Stats:
 | Stat | Value |
@@ -23,4 +29,3 @@ In Tinker's Construct, Aurorian Steel has the Well-Established trait.
 | Armor Reduction Legs: | 7 |
 | Armor Reduction Feet: | 4 |
 | Armor Toughness: | 2 |
-

@@ -16,3 +16,35 @@ It can also be used to craft [portal frames.](https://github.com/elseytd/TheAuro
 | Efficiency: | 4.5 |  
 | Base Damage: | 1.5 |
 | Enchantability: | 14 |
+
+## Tinker's Construct Stats:
+
+**Traits:**
+
+All Parts: Cheap (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian)
+
+_**Head:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 120 |
+| Mining Level: | Iron |
+| Mining Speed: | 4.25 |
+| Attack: | 3 |
+
+_**Handle:**_
+| Name | Value |
+| --- | --- |
+| Modifier: | 0.3 |
+| Durability: | -30 |
+
+_**Extra:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 40 |
+
+_**Bow:**_
+| Name | Value |
+| --- | --- |
+| Drawspeed: | 5 |
+| Range Multiplier: | 0.4 |
+| Bonus Damage: | 1 |

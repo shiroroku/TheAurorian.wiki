@@ -26,3 +26,35 @@ Cerulean Armor is slightly better than Iron Armor.
 | Average Ore Count (per vein): | 13 | 
 | Minimum Height: | 5 |
 | Maximum Height: | 60 |
+
+## Tinker's Construct Stats:
+
+**Traits:**
+
+All parts: Aurorian Empowered (tool is faster when in the Aurorian)
+
+_**Head:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 270 |
+| Mining Level: | Diamond |
+| Mining Speed: | 7 |
+| Attack: | 3 |
+
+_**Handle:**_
+| Name | Value |
+| --- | --- |
+| Modifier: | 1 |
+| Durability: | 50 |
+
+_**Extra:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 75 |
+
+_**Bow:**_
+| Name | Value |
+| --- | --- |
+| Drawspeed: | 0.83 |
+| Range Multiplier: | 0.8 |
+| Bonus Damage: | 2 |

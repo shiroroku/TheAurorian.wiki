@@ -1,7 +1,12 @@
-**The Scrapper will give you more Scrap for your tools than a furnace would at the cost of Crystals**. It will also scrap vanilla tools into nuggets. For vanilla items it will refund six nuggets per ingot. **For Loot Tools it will refund two scrap for every ingot (as if they were crafted like vanilla)**. The refund for scrap is capped at 9 per item.
+The Scrapper is a block that will increase the amount of [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap) gained from [uncraftable tools](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools).
 
-For Diamond it will round down, for example:   
-`Diamond Leggings is 7 Diamonds`  
-`(7 * 6) / 9 = 4.6` Rounded down to 4 diamonds
+You can place a [Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystals) on top to double its base speed (by default).
 
-Crystals can also speed up the Scrapper, check out the [Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystal) page for more details.
+Every time an item is scrapper, there is a 25% chance for the Crystal to break.
+
+![](https://imgur.com/OgYEd0V.png)  
+_The Scrapper's UI:_
+
+1: Slot for [Crystals](https://github.com/elseytd/TheAurorian/wiki/Crystals)  
+2: Input slot  
+3: Output slot

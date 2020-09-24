@@ -6,4 +6,4 @@ JEI — The [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper) and
 
 Tinker's Construct — Each tool page has its own section explaining this furthur.
 
-[Silentwood](https://github.com/elseytd/TheAurorian/wiki/Silentwood) | [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone) | [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean) | [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone) | [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
+[Silentwood](https://github.com/elseytd/TheAurorian/wiki/Silentwood) | [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone) | [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone) | [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean) | [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)

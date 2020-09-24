@@ -1,9 +1,18 @@
-Silentwood is a common tree found in the Aurorian resembling Spruce trees but with light blue leaves and taller. It can be used most commonly to get Silentwood Sticks. Silentwood Leaves are also used to make Cerulean Arrows. **Out of all Silentwood tools, only the Silentwood Axe and Silentwood Pickaxe have special abilities.**
+Silentwood is a common tree found in the Aurorian, resembling Spruce Trees; but with light blue leaves, and they're taller. 
 
-The Silentwood Axe has a 75% chance to heal one damage only when mining Silentwood Logs.
+Its main use is to function as normal wood would, being used as a crafting material (and decoration if one is so inclined)
 
-The Silentwood Pickaxe has the ability to mine higher levels the more damaged it becomes. Even though the Harvest level increases, the mining speed does not, this means **mining obsidian with this pickaxe is possible but takes a very very long time**. Durability to harvest level:
+You can craft Silentwood Sticks (which must be used in place of normal ones to make Aurorian tools) and planks out of them.
 
+The leaves can be used to craft [Cerulean Arrows](https://github.com/elseytd/TheAurorian/wiki/Cerulean-Arrows).
+
+## Abilities
+
+* Sticks - Can be used to light the [portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
+* Pickaxe - Can mine at higher levels the lower the durability is (exact info below)
+* Axe - Has a (75%) chance to restore 1 durability point while mining Silentwood Logs
+
+### Pickaxe Mining Level Chart:
 | % of Durability left | Harvest level |
 | --- | --- |
 | 75% to 100% | 0 (Stone) |

@@ -1,23 +1,66 @@
 This guide will explain how to complete the bosses this mod has to offer. If you wish to find out for yourself please don't read this since it will contain spoilers. Also if you feel the bosses or dungeons are too weak there are options in the config file to scale their health and mob density.
 
 ### Arriving in The Aurorian:
+
 Once you are in The Aurorian (Check out [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal) for how to get there) you should start mining for Cerulean Ore. Cerulean is required for Lockpicks which will let you enter the first dungeon. You should also get enough to make a shield and armor, or have iron armor and tools already. You can also go deeper and mine some Moonstone for Moonstone Tools.
 
-### Runestone Dungeon:
-The first dungeon looks like a navy blue brick tower, this is the Runestone Dungeon. On one side there is a locked gate that can be opened with Runestone Keys or with a Lockpick. If you have trouble finding the dungeon you can craft yourself a Dungeon Locator with some Aurorian Glass, Cerulean and Moonstone Nuggets.
 
-The mobs here are the Aurorian Slime and Undead Knights. Aurorian Slimes are small fast slimes that will try to rush down the player, its recommended to destroy these spawners first. Undead Knights are large, slow, and tanky zombies that will inflict hunger if they hit you.
+# Runestone Dungeon:
+The Runestone Dungeon is a tower-like structure, with a navy blue colouration.
+![](https://imgur.com/OwXS9Ra.png)
 
-After fighting up through all the floors you will reach the the boss room. This boss is the Runestone Dungeon Keeper, a tall skeleton that wields a bow and a sword. It's recommended that you bring a shield for this boss because of its arrows. The Keeper will try to shoot arrows from a distance and knock you back with a sword if you get close. When its health is low it will start panicking and will fire a huge volley of arrows. During this it moves very slow and its best to either use a shield or cover to get close.
+To get inside, you will need Lockpicks (or a key)
 
-Killing the Keeper will drop the Keeper Amulet and a Loot Key to enter the Runestone Dungeon's loot room. The amulet will be used to craft the key to the next dungeon.
+**Lockpick Recipe**
 
-### Moon Temple:
-The second dungeon is the Moon Temple, a floating temple surrounded by islands with a narrow spiral path to the ground. An important resource found at moon temples are Moon Gems. They are found on the floating pillar islands around the temple and can be acquired without killing any bosses. There are only a total of 24 Moon Gems per Moon Temple.
+![](https://imgur.com/yQutyVn.png)
 
-After you have crafted the Moon Temple Key you can enter the temple. The mobs in these temples are Crystalline Sprites, Moon Acolytes, and Aurorian Slimes. Crystalline Sprites are floating pink beings that shoot beams at the player. Moon Acolytes are one eyed robed creatures that will levitate anyone they hit. The Aurorian Slimes only spawn from spawners in the bar mazes and are the only spawners in the dungeon. The sprites and acolytes do not spawn from spawners and instead spawn randomly in the temple. 
 
-The Moon Temple has two sides, each holding a fragment of a key. Once both fragments are obtained you can craft the Moon Temple Cell Key which leads to the boss room. This boss is the Moon Queen, she wears heavy armor and a shield and mostly plays defensively. She will try to circle around the player with her guard up, blocking any damage you do while dishing out some if you get too close. After a bit she will do her charge attack, where she charges at the player and hits them up into the air. The lower her health is, the more charges she will do if she misses.
+Keys can sometimes be found inside of these [Darkstone Houses](https://github.com/elseytd/TheAurorian/wiki/Structures#and-these-darkstone-houses)
 
-A recommended way to beat this boss is by using the lightning enchant since it will do extra damage depending on how much armor they wear. After beating her she will drop the Dark Amulet which will be used for the Darkstone Key. As of right now the Darkstone Dungeon and boss is in development.
+![](https://imgur.com/BjSvxor.png)
 
+It's filled with Undead Knights and Aurorian Slimes, several chests of loot, and parkour to get to the other floors.
+
+At the top awaits the Runestone Dungeon Keeper, an undead knight who will rapid-fire arrows at you if he takes too much damage.
+
+Defeating him awards you with a Dungeon Keeper Amulet (which you can use to craft a Darkstone Key), and a [Runestone Dungeon Loot Key](https://imgur.com/BWHtGgA), which you can use to unlock the chest of goodies behind the boss chamber.
+
+
+
+
+# Darkstone Dungeon
+
+Using your new-found Dungeon Keeper Amulet, you can craft a Darkstone Key; which lets you access the maze-like Darkstone Dungeon.
+
+**Key Recipe (Shapeless)**
+
+![](https://imgur.com/f7WLWYd.png)
+
+
+**The dungeon entrance may look imposing, but it's easy to get through:**
+
+![](https://imgur.com/fk4EJWE.png)
+
+It has a [maze-like structure to it](https://imgur.com/XRX8OYc), but the boss chamber at the end is quite spacious:
+
+![](https://imgur.com/zWkwlJj.png)
+
+**After you slay the Spider Mother and claim your loot,** you can craft a Moon Temple Key:
+
+![](https://imgur.com/QhqktRn.png)
+
+Use that at a Moon Temple to get inside, and face the final boss of the mod: The Moon Queen.
+
+# Moon Temple:
+Moon Temples are characterized by their ability to float above the world:
+
+![](https://imgur.com/AzqJXOv.png)
+
+The outer island have a total of 24 [Moon Gems](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem) on them, which you need to craft a few items.
+
+The [boss chamber](https://imgur.com/dGKv7rS) is reached after gathering the Moon Temple Cell Key fragments from either side of the dungeon, and crafting a Moon Temple Cell Key:
+
+![](https://imgur.com/QQcS7sv.png)
+
+You can use the [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment) to defeat the Moon Queen faster.

@@ -1,13 +1,8 @@
 This is the official wiki for The Aurorian Mod by Elise. ([elseytd](https://github.com/elseytd)/[shiroroku](https://www.curseforge.com/members/shiroroku/))
 
-I recommend reading the Patchouli guide book, it's more organized and shows recipes/images; but this wiki will contain more numbers and stats.
+_Editor's Note: I (vizthex) have overhauled this entire wiki, so it should be as up-to-date and readable as the guide book is._
 
-_I (vizthex) will help add images for things so that you aren't assaulted by Java code, which is hard to read._
-
-(Also this wiki still is WIP, new stuff is added when I get the time so be sure to stop by now and then!)
-
-_I (vizthex) maintain this wiki now, so it should be 100% up-to-date._
-
+_**Please report any issues you find with the Wiki to me or Elise! (like broken links/images & such)**_
 
 ## Links: 
 [The Aurorian Discord here](https://discord.gg/8tczsgx)  

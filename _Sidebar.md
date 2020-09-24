@@ -10,7 +10,7 @@
 * [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone)
 * [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean)
-* [Loot Tools](https://github.com/elseytd/TheAurorian/wiki/Loot-Tools-(Aurorianite-Crystalline-Umbra))
+* [Loot Tools](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-(Aurorianite%7CCrystalline%7CUmbra))
 * [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
 * [Silentwood](https://github.com/elseytd/TheAurorian/wiki/Silentwood)
 

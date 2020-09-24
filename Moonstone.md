@@ -25,7 +25,7 @@ Moonstone Tools have the ability to use less durability at night (50% chance to 
 
 **Traits:**
 
-Moonlit (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian) on all parts
+All parts: Moonlit (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian)
 
 _**Head:**_
 | Name | Value |

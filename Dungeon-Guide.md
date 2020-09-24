@@ -57,7 +57,7 @@ Moon Temples are characterized by their ability to float above the world:
 
 ![](https://imgur.com/AzqJXOv.png)
 
-The outer island have a total of 24 [Moon Gems](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem) on them, which you need to craft a few items.
+The outer islands have a total of 32 [Moon Gems](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem) on them, which you need to craft a few items.
 
 The [boss chamber](https://imgur.com/dGKv7rS) is reached after gathering the Moon Temple Cell Key fragments from either side of the dungeon, and crafting a Moon Temple Cell Key:
 

@@ -5,4 +5,4 @@ This will be a list of items that aren't yet fully implemented, or plan to be ad
 * Underground Mushroom Biome - A biome that will generate underground, populated by Indigo Mushrooms
 * Placable Trophies - Each boss trophy is planned to be a placable block in the future
 
-_Information taken from Elise on the [Aurorian Discord](https://discord.com/invite/8tczsgx), mod config, and JEI item list_
+_Information taken from Elise on the [Aurorian Discord](https://discord.com/invite/8tczsgx), the mod config, and JEI item list_

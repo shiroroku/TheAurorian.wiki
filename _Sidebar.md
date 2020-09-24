@@ -3,7 +3,7 @@
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
 * [CraftTweaker](https://github.com/elseytd/TheAurorian/wiki/CraftTweaker-Integration)
 * [Dungeon Locator](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Locator)
-* [Dungeons](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Guide)
+* [Dungeon Progression](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Guide)
 * [Structures](https://github.com/elseytd/TheAurorian/wiki/Structures)
 
 ##### Tool/Armor Materials

@@ -16,6 +16,7 @@
 * [Looted Tools](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools)
 * [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
+* [Aurorian Slime Boots](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slime-Boots)
 
 ##### Enchantments
 * [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment)
@@ -29,6 +30,7 @@
 * [Cerulean Arrows](https://github.com/elseytd/TheAurorian/wiki/Cerulean-Arrows)
 * [Aurorian Slimeball](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slimeball)
 * [Moon's Shield](https://github.com/elseytd/TheAurorian/wiki/Moon's-Shield)
+* [Sticky Spiker](https://github.com/elseytd/TheAurorian/wiki/Sticky-Spiker)
 
 ##### Blocks
 * [Aurorian Furnace](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace)

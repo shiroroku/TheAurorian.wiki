@@ -1,7 +1,16 @@
-The Moonlight Forge is a block that can craft certain special tools and items that could only be found in dungeons before.
+The Moonlight Forge can be used to make the [uncraftable dungeon item](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools) using [Moonstone Tools](https://github.com/elseytd/TheAurorian/wiki/Moonstone) and 1 of the respective ingot.
 
-The forge has three slots, two inputs and one output. Along with a square between the input slots showing the forge's current status. For the forge to function it **must have moonlight and a clear path to the sky**. Height affects the crafting speed. The higher up it is, the faster it crafts. It can see the sky through glass, allowing you to keep it indoors as long as you have a skylight for it.
+The [Moon's Shield]() can also be crafted here, using a Moonstone Shield and [Moon Queen Trophy](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
 
-The forge also has simple Redstone control, it can be disabled by powering it with Redstone. When powered it will not craft, perform recipe checks, or moonlight checks.
+The higher it is, the faster it crafts.
 
-When doing recipes that require tool inputs, **the forge will carry over durability and enchantments** to the output tool.
+If given a redstone signal, crafting will be paused and it won't check for moonlight.
+
+### UI Info
+![](https://imgur.com/lQ970Sk.png)  
+_The Moonlight Forge's UI_
+
+1: Input slot  
+2: Moonlight detector. The forge must have direct access to the sky.  
+3: "Catalyst" slot. This item is used during crafting  
+4: Output slot

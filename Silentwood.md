@@ -26,5 +26,5 @@ The leaves can be used to craft [Cerulean Arrows](https://github.com/elseytd/The
 | Harvest level: | 0 (Stone) |
 | Durability: | 59 |
 | Efficiency: | 3.0 |
-| Damage: | 0.0 |
+| Base Damage: | 1.0 (?)|
 | Enchantability: | 20 |

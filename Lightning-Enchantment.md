@@ -1,3 +1,13 @@
-**The Lightning Enchantment deals extra damage per armor piece the target is wearing.** The enchantment has four levels, each level increases how many armor pieces the enchant will do extra damage on. For example: with a Lightning II enchanted sword, attacking a fully armored target will do only do damage counting two pieces.
+**The Lightning Enchantment deals extra damage per armor piece the target is wearing.**
 
-By default, the damage multiplier is 0.2. This means at max, it can do an extra 0.8 damage. If you feel this is too weak there's a config option for it. **Lightning can be countered with the Lightning Resistance Enchantment** [more info about that here](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment). Leather Armor is also Lightning resistant.
+The enchantment has four levels, each level increases how many pieces of armour are factored in.
+
+For example: With a sword enchanted with Lightning II, attacking a fully armored target will act as is they're wearing two pieces of armor.
+
+By default, the damage multiplier is 0.2 (+20%). This means at max level, it will do an extra 1.8 (+80%, 100% being the base damage) damage.
+
+If you feel this is too weak there's a config option for it.
+
+**Lightning can be countered with the [Lightning Resistance Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment)**.
+
+Leather Armor is Lightning resistant.

@@ -1,6 +1,5 @@
 ##### General
 * [Home](https://github.com/elseytd/TheAurorian/wiki)
-* [Mod Config](https://github.com/elseytd/TheAurorian/wiki/Mod-Config)
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
 * [Cross-Mod Compatibility {CT & TiC}](https://github.com/elseytd/TheAurorian/wiki/Cross-Mod-Compatibility)
 * [CraftTweaker Support](https://github.com/elseytd/TheAurorian/wiki/CraftTweaker-Integration)

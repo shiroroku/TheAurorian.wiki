@@ -16,7 +16,7 @@ To get inside, you will need Lockpicks (or a key)
 ![](https://imgur.com/yQutyVn.png)
 
 
-Keys can sometimes be found inside of these [Darkstone Houses](https://github.com/elseytd/TheAurorian/wiki/Structures#and-these-darkstone-houses)
+Keys can sometimes be found inside of these [Umbra Towers](https://github.com/elseytd/TheAurorian/wiki/Structures#and-these-umbra-towers)
 
 ![](https://imgur.com/BjSvxor.png)
 

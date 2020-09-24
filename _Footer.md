@@ -1,1 +1,1 @@
-[tweaked in the mod config](https://github.com/elseytd/TheAurorian/wiki/Mod-Config)
+Thanks for reading!

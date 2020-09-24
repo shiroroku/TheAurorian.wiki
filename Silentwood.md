@@ -28,3 +28,35 @@ The leaves can be used to craft [Cerulean Arrows](https://github.com/elseytd/The
 | Efficiency: | 3.0 |
 | Base Damage: | 1.0? (Needs confirmation)|
 | Enchantability: | 20 |
+
+## Tinker's Construct Stats:
+
+**Traits:**
+
+All parts: Ecological (repairs itself over time), Aurorian Empowered (tool is faster when in the Aurorian)
+
+_**Head:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 35 |
+| Mining Level: | Stone |
+| Mining Speed: | 1.75 |
+| Attack: | 2 |
+
+_**Handle:**_
+| Name | Value |
+| --- | --- |
+| Modifier: | 1.25 |
+| Durability: | 30 |
+
+_**Extra:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 15 |
+
+_**Bow:**_
+| Name | Value |
+| --- | --- |
+| Drawspeed: | 1 |
+| Range Multiplier: | 1.25 |
+| Bonus Damage: | 0 |

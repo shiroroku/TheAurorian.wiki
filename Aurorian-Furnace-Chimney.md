@@ -1,4 +1,8 @@
-**Speeds up smelting when placed on top of Aurorian Furnaces**. Max chimneys and speed multiplier can be changed in the config. Chimneys can be auto-stacked on top by right-clicking the furnace with them. There can also be blocks in between the furnace and the chimneys.
+Speeds up the [Aurorian Furnace](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace) when placed on top of it.
 
-The furnace calculates the speed by: `(Number of Chimneys / Maximum Chimneys) * Speed Multiplier`  
-To calculate the burntime of an item: `Item Burn Time - Item Burn Time * Speed`
+Max chimneys and speed multiplier can be changed in the mod config (by default, 10 max; +25% speed)
+
+Chimneys can be auto-stacked on top by right-clicking the furnace while holding them. There can also be blocks in between the furnace and the chimneys.
+
+The furnace calculates the speed using this formula: `(Number of Chimneys / Maximum Chimneys) * Speed Multiplier`  
+To calculate the burn time of an item: `Item Burn Time - Item Burn Time * Speed`

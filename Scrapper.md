@@ -4,6 +4,7 @@ You can place a [Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystals) 
 
 Every time an item is scrapped, there is a 25% chance for the Crystal on top to break.
 
+### UI Info
 ![](https://imgur.com/OgYEd0V.png)  
 _The Scrapper's UI_
 

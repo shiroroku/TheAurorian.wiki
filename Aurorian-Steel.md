@@ -10,10 +10,6 @@ This means the pickaxe in the above screenshot will cost 175 "XP" to turn Effici
 
 And to get the pickaxe to Efficiency V would cost ~2,055 "XP" total.
 
-## Tinker's Compatability
-
-In Tinker's Construct, Aurorian Steel has the Well-Established (Increases XP gain when the tool is used) and Aurorian Empowered (Tool is stronger when in the Aurorian) traits.
-
 ### Material Stats:
 | Stat | Value |
 | --- | --- |
@@ -29,3 +25,36 @@ In Tinker's Construct, Aurorian Steel has the Well-Established (Increases XP gai
 | Armor Reduction Legs: | 7 |
 | Armor Reduction Feet: | 4 |
 | Armor Toughness: | 2 |
+
+
+## Tinker's Construct Stats:
+
+**Traits:**
+
+All Parts: Well-Established, (gain more XP when the tool is used), Aurorian Empowered (tool is faster when in the Aurorian)
+
+_**Head:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 950 |
+| Mining Level: | Cobalt |
+| Mining Speed: | 8.2 |
+| Attack: | 7.5 |
+
+_**Handle:**_
+| Name | Value |
+| --- | --- |
+| Modifier: | 1.5 |
+| Durability: | -75 |
+
+_**Extra:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 250 |
+
+_**Bow:**_
+| Name | Value |
+| --- | --- |
+| Drawspeed: | 2.5 |
+| Range Multiplier: | 2 |
+| Bonus Damage: | 9 |

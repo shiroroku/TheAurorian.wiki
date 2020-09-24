@@ -2,6 +2,7 @@ Aurorianite, Crystalline, and Umbra tools all have the same base stats; but each
 
 You can craft them in a [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge) (using [Moonstone Tools](https://github.com/elseytd/TheAurorian/wiki/Moonstone) + 1 Ingot), but they are primarily found in the [various dungeons.](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Guide)
 
+None of them have support for [Tinker's Construct](https://github.com/elseytd/TheAurorian/wiki/Cross-Mod-Compatability)
 
 ## Abilities
 ### Aurorianite:

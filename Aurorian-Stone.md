@@ -21,7 +21,7 @@ It can also be used to craft [portal frames.](https://github.com/elseytd/TheAuro
 
 **Traits:**
 
-All Parts: Cheap (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian)
+All Parts: Cheap (get more durability out of repairs), Aurorian Empowered (tool is faster when in the Aurorian)
 
 _**Head:**_
 | Name | Value |

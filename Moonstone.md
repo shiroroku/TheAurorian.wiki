@@ -1,8 +1,8 @@
-Moonstone is a cream colored metallic material found when mining deep in The Aurorian. It generates similar to Iron Ore at a lower height and can be used for tools. Unlike other materials, Moonstone cannot be made into armor.
+Moonstone is a cream-colored, metallic material found while mining.
 
-**Moonstone tools all have the ability to take less damage at night, and more during the day**. If it's day out the tool will take normal damage plus a 50% chance to take another. When it's night the tool has a 50% to not take any damage.
+Moonstone is unique as it has no armor set (though [Cerulean armor](https://github.com/elseytd/TheAurorian/wiki/Cerulean) could be seen as its pair)
 
-The Moonlit trait for Tinker's Construct Moonstone tools also behave the same way.
+Moonstone Tools have the ability to use less durability at night (50% chance to take 0 damage), but more during the day (50% chance to take 2 damage).
 
 ### Material Stats:
 | Stat | Value |
@@ -10,13 +10,43 @@ The Moonlit trait for Tinker's Construct Moonstone tools also behave the same wa
 | Harvest level: | 2 (Diamond) |
 | Durability: | 250 |
 | Efficiency: | 7.0 |
-| Damage: | 2.5 |
+| Base Damage: | 2.5 |
 | Enchantability: | 14 |
 
 ### Ore Generation:
 | Stat | Value |
 | --- | --- |
-| Ore Size: | 9 |
-| Ore Count: | 2 |
+| Ore Vein Size: | 9 |
+| Average Ore Count (per vein): | 2 |
 | Minimum Height: | 5 |
 | Maximum Height: | 30 |
+
+## Tinker's Construct Stats:
+
+Traits: Moonlit (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian) on all parts
+
+_**Head:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 320 |
+| Mining Level: | Iron |
+| Mining Speed: | 5.5 |
+| Attack: | 3.5 |
+
+_**Handle:**_
+| Name | Value |
+| --- | --- |
+| Modifier: | 0.75 |
+| Durability: | 50 |
+
+_**Extra:**_
+| Name | Value |
+| --- | --- |
+| Durability: | 120 |
+
+_**Bow:**_
+| Name | Value |
+| --- | --- |
+| Drawspeed: | 2 |
+| Range Multiplier: | 1.5 |
+| Bonus Damage: | 7 |

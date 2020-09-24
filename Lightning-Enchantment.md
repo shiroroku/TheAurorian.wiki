@@ -4,7 +4,7 @@ The enchantment has four levels, each level increases how many pieces of armour 
 
 For example: With a sword enchanted with Lightning II, attacking a fully armored target will act as is they're wearing two pieces of armor.
 
-By default, the damage multiplier is 0.2 (+20%). This means at max level, it will do an extra 1.8 (+80%, 100% being the base damage) damage.
+By default, the damage multiplier is 0.2 (Flat damage added per armor). This means at max level, it will do an extra 0.8 damage (# of armor * damage multiplier config).
 
 If you feel this is too weak there's a config option for it.
 

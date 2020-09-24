@@ -1,11 +1,13 @@
 ##### General
 * [Home](https://github.com/elseytd/TheAurorian/wiki)
+* [Mod Config](https://github.com/elseytd/TheAurorian/wiki/Mod-Config)
 * [Aurorian Portal](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)
 * [Cross-Mod Compatibility {CT & TiC}](https://github.com/elseytd/TheAurorian/wiki/Cross-Mod-Compatibility)
 * [CraftTweaker Support](https://github.com/elseytd/TheAurorian/wiki/CraftTweaker-Integration)
 * [Dungeon Locator](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Locator)
 * [Dungeon Progression](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Guide)
 * [Structures](https://github.com/elseytd/TheAurorian/wiki/Structures)
+* [Enemies](https://github.com/elseytd/TheAurorian/wiki/Enemies)
 
 ##### Tools & Armor
 * [Silentwood](https://github.com/elseytd/TheAurorian/wiki/Silentwood)
@@ -26,14 +28,18 @@
 * [Cerulean Cups](https://github.com/elseytd/TheAurorian/wiki/Cerulean#items)
 * [Cerulean Bucket](https://github.com/elseytd/TheAurorian/wiki/Cerulean#items)
 * [Cerulean Arrows](https://github.com/elseytd/TheAurorian/wiki/Cerulean-Arrows)
+* [Aurorian Slimeball](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slimeball)
+* [Moon's Shield](https://github.com/elseytd/TheAurorian/wiki/Moon's-Shield)
 
 ##### Blocks
 * [Aurorian Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
 * [Moon Gem](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem)
 * [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)
 * [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper)
+* [Geode (Ore)](https://github.com/elseytd/TheAurorian/wiki/Geodes)
 
 ##### Miscellaneous
 * [Unused & Future Content](https://github.com/elseytd/TheAurorian/wiki/Unimplemented-and-or-Upcoming-Content)
 * [Moonwater Lakes](https://github.com/elseytd/TheAurorian/wiki/Moonwater-Lakes)
+* [Boss Trophies](https://github.com/elseytd/TheAurorian/wiki/Trophies)
 * [About me](https://github.com/elseytd/TheAurorian/wiki/About-me)

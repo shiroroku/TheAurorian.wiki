@@ -16,7 +16,7 @@ To get inside, you will need Lockpicks (or a key)
 ![](https://imgur.com/yQutyVn.png)
 
 
-Keys can sometimes be found inside of these [Umbra Towers](https://github.com/elseytd/TheAurorian/wiki/Structures#and-these-umbra-towers)
+Keys can sometimes be found inside of [Umbra Towers](https://github.com/elseytd/TheAurorian/wiki/Structures#and-these-umbra-towers), Urns, and other Ruins.
 
 ![](https://imgur.com/BjSvxor.png)
 

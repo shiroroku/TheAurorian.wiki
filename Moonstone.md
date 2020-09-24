@@ -23,7 +23,9 @@ Moonstone Tools have the ability to use less durability at night (50% chance to 
 
 ## Tinker's Construct Stats:
 
-Traits: Moonlit (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian) on all parts
+**Traits:**
+
+Moonlit (same ability as normal tools), Aurorian Empowered (tool is faster when in the Aurorian) on all parts
 
 _**Head:**_
 | Name | Value |

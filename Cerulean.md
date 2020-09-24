@@ -1,6 +1,6 @@
-Cerulean is unique, as it doesn't have a set of tools. (save for Cups, Lockpicks, Buckets, and Shields)
+Cerulean is unique, as it doesn't have a set of tools (though [Moonstone Tools](https://github.com/elseytd/TheAurorian/wiki/Moonstone) could be seen as its pair), but it does have a few utility items (listed below)
 
-Cerulean armor is slightly better than Iron Armor.
+Cerulean Armor is slightly better than Iron Armor.
 
 ## Items
 * Cerulean Cup - Used to craft various types of tea

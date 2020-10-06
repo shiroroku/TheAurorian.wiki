@@ -70,7 +70,7 @@ They drop [Soulless Flesh](https://imgur.com/E7pIPZh) when killed.
 
 The Runestone Dungeon Keeper guards the [Runestone Dungeons](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Guide#runestone-dungeon), and will attack the player by firing arrows.
 
-As it gets attacked, there's a chance that it will do a rapid-fire attack, almost certainly killing anyone who isn't prepared.
+Once it's health gets low, it will do a rapid-fire attack, almost certainly killing anyone who isn't prepared.
 
 Drops [his trophy](https://github.com/elseytd/TheAurorian/wiki/Trophies#runestone-dungeon-keeper), a [Runestone Loot Key](https://imgur.com/BWHtGgA), and a Dungeon Keeper Amulet on death.
 

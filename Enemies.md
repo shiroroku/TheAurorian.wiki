@@ -41,7 +41,7 @@ They drop [Aurorian Slimeballs](https://github.com/elseytd/TheAurorian/wiki/Auro
 
 ## Spiderling
 
-Spiderlings will spawn naturally in [Darkstone Dungeons](https://imgur.com/BdfrGQy), and will attempt to stop the player from facing the boss.
+Spiderlings will spawn naturally in [Darkstone Dungeons](https://github.com/elseytd/TheAurorian/wiki/Enemies#spirit), and will attempt to stop the player from facing the boss.
 
 They drop nothing when killed.
 
@@ -49,7 +49,7 @@ They drop nothing when killed.
 
 ## Crystalline Sprite
 
-Crystalline Sprites will spawn naturally in [Moon Temples](https://imgur.com/xfVHnv8), and will attempt to stop the player from facing the boss.
+Crystalline Sprites will spawn naturally in [Moon Temples](https://github.com/elseytd/TheAurorian/wiki/Enemies#spirit), and will attempt to stop the player from facing the boss.
 
 They drop [Crystals](https://github.com/elseytd/TheAurorian/wiki/Crystals) when killed.
 
@@ -57,7 +57,7 @@ They drop [Crystals](https://github.com/elseytd/TheAurorian/wiki/Crystals) when 
 
 ## Moon Acolyte
 
-Moon Acolytes will spawn naturally in [Moon Temples](https://imgur.com/xfVHnv8), and will attempt to stop the player from facing the boss.
+Moon Acolytes will spawn naturally in [Moon Temples](https://github.com/elseytd/TheAurorian/wiki/Enemies#spirit), and will attempt to stop the player from facing the boss.
 
 They drop [Soulless Flesh](https://imgur.com/E7pIPZh) when killed.
 

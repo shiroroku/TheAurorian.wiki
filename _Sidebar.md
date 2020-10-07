@@ -17,6 +17,7 @@
 * [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 * [Aurorian Slime Boots](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slime-Boots)
+* [Spectral Silk](https://github.com/elseytd/TheAurorian/wiki/Spectral-Silk-Armor)
 
 ##### Enchantments
 * [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment)
@@ -31,6 +32,7 @@
 * [Aurorian Slimeball](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slimeball)
 * [Moon's Shield](https://github.com/elseytd/TheAurorian/wiki/Moon's-Shield)
 * [Sticky Spiker](https://github.com/elseytd/TheAurorian/wiki/Sticky-Spiker)
+* [Spectral Silk](https://github.com/elseytd/TheAurorian/wiki/Spectral-Silk)
 
 ##### Blocks
 * [Aurorian Furnace](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace)
@@ -42,6 +44,7 @@
 
 ##### Miscellaneous
 * [Unused & Future Content](https://github.com/elseytd/TheAurorian/wiki/Unimplemented-and-or-Upcoming-Content)
+* [Version History](https://github.com/elseytd/TheAurorian/wiki/Version-History)
 * [Moonwater Lakes](https://github.com/elseytd/TheAurorian/wiki/Moonwater-Lakes)
 * [Boss Trophies](https://github.com/elseytd/TheAurorian/wiki/Trophies)
 * [About me](https://github.com/elseytd/TheAurorian/wiki/About-me)

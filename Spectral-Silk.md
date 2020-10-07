@@ -1,3 +1,1 @@
-Silk crafted from
-
-_Page is WIP_
+Dropped by [Spirits](https://github.com/elseytd/TheAurorian/wiki/Enemies#spirit) or found in the [Darkstone Dungeon.](https://github.com/elseytd/TheAurorian/wiki/Enemies#spirit)

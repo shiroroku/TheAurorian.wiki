@@ -2,6 +2,8 @@ This is the official wiki for The Aurorian Mod by Elise. ([elseytd](https://gith
 
 _Editor's Note: I (vizthex) have overhauled this entire wiki, so it should be as up-to-date and readable as the guide book is._
 
+_**NOTE: The default dimension ID (424) conflicts with DivineRPG! Be sure to change one of them before loading the game.**_
+
 _**Please report any issues you find with the Wiki to me or Elise! (like broken links/images & such)**_
 
 ## Links: 

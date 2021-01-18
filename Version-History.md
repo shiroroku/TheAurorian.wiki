@@ -1,6 +1,11 @@
-Latest build: Oct0720
+## Release-Jan1121:
+### Changelog
+- Added NIGHTMARE mode in config (use at your own risk!)
+- Added Moon Torch Patreon item
+- Increased jump delay on Aurorian Slimes
 
-Changelog:
+## Release-Oct0720:
+### Changelog
 - Buffed Runestone Dungeon Keeper Boss
 - Added Tea effect multiplier
 - Added Spectral Armor

@@ -10,4 +10,4 @@ If you feel this is too weak there's a config option for it.
 
 **Lightning can be countered with the [Lightning Resistance Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment)**.
 
-Leather Armor is Lightning resistant.
+Leather Armor is innately lightning resistant.

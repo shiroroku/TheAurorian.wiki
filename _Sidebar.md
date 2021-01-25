@@ -18,10 +18,11 @@
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 * [Aurorian Slime Boots](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slime-Boots)
 * [Spectral Silk](https://github.com/elseytd/TheAurorian/wiki/Spectral-Silk-Armor)
+* [Knight Armor](https://github.com/elseytd/TheAurorian/wiki/Knight-Armor)
 
 ##### Enchantments
-* [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment)
-* [Lightning Resistance Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment)
+* [Lightning](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment)
+* [Lightning Resistance](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment)
 
 ##### Items
 * [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)

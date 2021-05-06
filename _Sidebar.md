@@ -30,6 +30,7 @@
 * [Cerulean Cups](https://github.com/elseytd/TheAurorian/wiki/Cerulean#items)
 * [Cerulean Bucket](https://github.com/elseytd/TheAurorian/wiki/Cerulean#items)
 * [Cerulean Arrows](https://github.com/elseytd/TheAurorian/wiki/Cerulean-Arrows)
+* [Crystal Arrows](https://github.com/elseytd/TheAurorian/wiki/Crystal-Arrows)
 * [Aurorian Slimeball](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slimeball)
 * [Moon's Shield](https://github.com/elseytd/TheAurorian/wiki/Moon's-Shield)
 * [Sticky Spiker](https://github.com/elseytd/TheAurorian/wiki/Sticky-Spiker)

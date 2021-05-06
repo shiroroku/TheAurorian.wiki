@@ -48,4 +48,3 @@
 * [Version History](https://github.com/elseytd/TheAurorian/wiki/Version-History)
 * [Moonwater Lakes](https://github.com/elseytd/TheAurorian/wiki/Moonwater-Lakes)
 * [Boss Trophies](https://github.com/elseytd/TheAurorian/wiki/Trophies)
-* [About me](https://github.com/elseytd/TheAurorian/wiki/About-me)

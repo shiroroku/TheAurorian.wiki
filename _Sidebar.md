@@ -13,7 +13,7 @@
 * [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone)
 * [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
 * [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean)
-* [Looted Tools](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools)
+* [Looted Tools (Aurorianite, Crystalline, and Umbra)](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools)
 * [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 * [Aurorian Slime Boots](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slime-Boots)
@@ -25,8 +25,8 @@
 * [Lightning Resistance](https://github.com/elseytd/TheAurorian/wiki/Lightning-Resistance-Enchantment)
 
 ##### Items
-* [Scrap](https://github.com/elseytd/TheAurorian/wiki/Scrap)
-* [Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystal)
+* [Scrap (Aurorianite, Crystalline, and Umbra)](https://github.com/elseytd/TheAurorian/wiki/Scrap)
+* [Aurorian Crystal](https://github.com/elseytd/TheAurorian/wiki/Crystals)
 * [Cerulean Cups](https://github.com/elseytd/TheAurorian/wiki/Cerulean#items)
 * [Cerulean Bucket](https://github.com/elseytd/TheAurorian/wiki/Cerulean#items)
 * [Cerulean Arrows](https://github.com/elseytd/TheAurorian/wiki/Cerulean-Arrows)
@@ -38,7 +38,7 @@
 
 ##### Blocks
 * [Aurorian Furnace](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace)
-* [Aurorian Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
+* [Furnace Chimney](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace-Chimney)
 * [Moon Gem](https://github.com/elseytd/TheAurorian/wiki/Moon-Gem)
 * [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)
 * [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper)

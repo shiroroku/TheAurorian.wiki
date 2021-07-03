@@ -13,7 +13,7 @@
 * [Aurorian Stone](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Stone)
 * [Moonstone](https://github.com/elseytd/TheAurorian/wiki/Moonstone)
 * [Cerulean](https://github.com/elseytd/TheAurorian/wiki/Cerulean)
-* [Looted Tools (Aurorianite, Crystalline, and Umbra)](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools)
+* [Looted Tools (Aurorianite, Crystalline, and Umbra)](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools-(Aurorianite,-Crystalline,-and-Umbra))
 * [Aurorian Steel](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Steel)
 * [Sickles](https://github.com/elseytd/TheAurorian/wiki/Sickles)
 * [Aurorian Slime Boots](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Slime-Boots)

@@ -1,4 +1,4 @@
-There are three kinds of scrap, each corresponding with one of the [uncraftable materials:](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools)
+There are three kinds of scrap, each corresponding with one of the [uncraftable materials:](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools-(Aurorianite,-Crystalline,-and-Umbra))
 
 * Aurorianite Scrap
 * Crystalline Scrap

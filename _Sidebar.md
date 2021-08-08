@@ -24,6 +24,11 @@
 * [[Lightning|Lightning-Enchantment]]
 * [[Lightning Resistance|Lightning-Resistance-Enchantment]]
 
+##### Crops & Foods
+* [[Teas|Tea]]
+* [[Lavender]]
+* [[Lavender Bread]]
+
 ##### Items
 * [[Scrap (Aurorianite, Crystalline, and Umbra)|Scrap]]
 * [[Aurorian Crystal|Crystals]]

@@ -1,1 +1,0 @@
-Crystal arrows have extra knockback, but fly at a lower velocity. They can be crafted using Crystals, Sticks, and Silentwood Leaves.

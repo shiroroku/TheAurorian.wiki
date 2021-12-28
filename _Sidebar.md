@@ -1,3 +1,8 @@
+##### Redirect
+* Be sure to go to the [new wiki](https://aurorian.fandom.com/wiki/The_Aurorian_Mod_Wiki) for updated information!
+* _(This one is being kept due to the patchouli book using links to it, and until Elise updates those I can't fully delete this wiki)_
+* _(It's also some cool history and legacy stuff, so maybe it'll stick around forever)_
+
 ##### General
 * [[Home]]
 * [[Aurorian Portal]]

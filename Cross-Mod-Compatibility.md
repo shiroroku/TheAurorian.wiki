@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Mod_Integration*
+
 The Aurorian has integration with a few mods, the current list being:
 
 [**CraftTweaker**](https://github.com/elseytd/TheAurorian/wiki/CraftTweaker-Integration) — Recipes for the [Scrapper](https://github.com/elseytd/TheAurorian/wiki/Scrapper) and [Moonlight Forge](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge) can be changed. Support was added in [Beta-May0420.](https://github.com/elseytd/TheAurorian/wiki/Version-History#beta-may0420)

@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Category:Enemies*
+
 This page will list all of the enemies from the Aurorian, and provide basic info about what they do; as well as anything they might drop..
 
 ### Navigation:

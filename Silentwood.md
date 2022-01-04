@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Silentwood_Tree*
+
 Silentwood is a common tree found in the Aurorian, resembling Spruce Trees; but with light blue leaves, and they're taller. 
 
 Its main use is to function as normal wood would, being used as a crafting material (and decoration if one is so inclined)

@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Aurorian_Stone*
+
 Aurorian Stone is analogous to normal Stone, but as with all Aurorian tools it holds its own unique abilities.
 
 It can also be used to craft [portal frames.](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Portal)

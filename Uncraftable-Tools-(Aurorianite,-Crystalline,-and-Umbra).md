@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Category:Scrap_Gear*
+
 Aurorianite, Crystalline, and Umbra tools all have the same base stats; but each one has a special ability that distinguishes them from the others. Each one can be converted to [scrap of their type](https://github.com/elseytd/TheAurorian/wiki/Scrap), which can then be used to make ingot versions of each one. (9 scrap per ingot)
 
 They are primarily found in the [various dungeons](https://github.com/elseytd/TheAurorian/wiki/Dungeon-Guide), but you can craft them in a [Moonlight Forge.](https://github.com/elseytd/TheAurorian/wiki/Moonlight-Forge)

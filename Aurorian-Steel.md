@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Aurorian_Steel*
+
 Aurorian Steel is an [amalgamation of all the other materials](https://imgur.com/QToNoF7), and is the strongest one available. As with all materials, it can be [tweaked in the mod config]()
 
 It has the **unique ability** to level up any enchantments placed on it (Does not level beyond max enchantment level), with an "XP bar" that increases as the item gets damaged:

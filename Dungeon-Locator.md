@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Dungeon_Locator*
+
 The Dungeon Locator is a simple item, used to locate dungeons (hence the name)
 
 You can change the mode with **shift+right-click**, and right-click to begin the location process.

@@ -30,7 +30,7 @@
 * [[Lightning Resistance|Lightning-Resistance-Enchantment]]
 
 ##### Crops & Foods
-* [Teas|Tea](https://aurorian.fandom.com/wiki/Tea)
+* [Teas](https://aurorian.fandom.com/wiki/Tea)
 * [Lavender](https://aurorian.fandom.com/wiki/Lavender)
 * [[Lavender Bread]]
 

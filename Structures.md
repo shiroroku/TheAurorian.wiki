@@ -1,8 +1,4 @@
-*Corresponding articles on Fandom:*
-
-*https://aurorian.fandom.com/wiki/Crypt*
-
-*https://aurorian.fandom.com/wiki/Umbra_Tower*
+*Corresponding articles on Fandom: https://aurorian.fandom.com/wiki/Category:Structures*
 
 The Aurorian mod adds a couple new structures to find in its dimension, each with loot:
 

@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Cerulean_Ingot*
+
 Cerulean is unique, as it doesn't have a set of tools (though [Moonstone Tools](https://github.com/elseytd/TheAurorian/wiki/Moonstone) could be seen as its pair), but it does have a few utility items (listed below)
 
 Cerulean Armor is slightly better than Iron Armor.

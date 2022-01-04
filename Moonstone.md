@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Moonstone_Ingot*
+
 Moonstone is a cream-colored, metallic material found while mining.
 
 Moonstone is unique as it has no armor set (though [Cerulean armor](https://github.com/elseytd/TheAurorian/wiki/Cerulean) could be seen as its pair)

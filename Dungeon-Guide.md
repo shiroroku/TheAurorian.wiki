@@ -1,3 +1,11 @@
+*Corresponding articles on Fandom:*
+
+*https://aurorian.fandom.com/wiki/Runestone_Dungeon*
+
+*https://aurorian.fandom.com/wiki/Darkstone_Dungeon*
+
+*https://aurorian.fandom.com/wiki/Moon_Temple*
+
 This guide will explain how to complete the bosses this mod has to offer. If you wish to find out for yourself please don't read this since it will contain spoilers. Also if you feel the bosses or dungeons are too weak there are options in the config file to scale their health and mob density.
 
 ### Arriving in The Aurorian:

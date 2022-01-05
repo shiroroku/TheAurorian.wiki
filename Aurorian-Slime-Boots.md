@@ -1,4 +1,6 @@
-If sneaking while jumping, gives a boost to your height.
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Aurorian_Slime_Boots*
+
+If sneaking while jumping, it gives a boost to your height.
 
 Also prevents fall damage.
 

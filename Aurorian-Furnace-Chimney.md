@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Aurorian_Furnace_Chimney*
+
 Speeds up the [Aurorian Furnace](https://github.com/elseytd/TheAurorian/wiki/Aurorian-Furnace) when placed on top of it.
 
 Max chimneys and speed multiplier can be changed in the mod config (by default, 10 max; +25% speed)

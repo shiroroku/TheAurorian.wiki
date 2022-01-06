@@ -1,3 +1,7 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Lightning_Resistance*
+
+
+
 **The Lightning Resistance Enchantment will counter extra damage taken from the [Lightning Enchantment](https://github.com/elseytd/TheAurorian/wiki/Lightning-Enchantment).**
 
 To be fully protected from the Lightning Enchantment, you must have it applied to all armor pieces. This is because of the way Lightning calculates damage, it will not count armor pieces that have this enchantment on them.

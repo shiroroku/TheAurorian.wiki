@@ -1,1 +1,1 @@
-Be sure to go to the [new wiki](https://aurorian.fandom.com/wiki/The_Aurorian_Mod_Wiki) for updated information!
+Be sure to go to the [new wiki](https://aurorian.fandom.com/wiki/Aurorian_Mod_Wiki) for updated information!

@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Lightning*
+
 **The Lightning Enchantment deals extra damage per armor piece the target is wearing.**
 
 The enchantment has four levels, each level increases how many pieces of armour are factored in.

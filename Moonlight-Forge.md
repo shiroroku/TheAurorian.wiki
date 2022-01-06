@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Moonlight_Forge*
+
 The Moonlight Forge can be used to make the [uncraftable dungeon item](https://github.com/elseytd/TheAurorian/wiki/Uncraftable-Tools) using [Moonstone Tools](https://github.com/elseytd/TheAurorian/wiki/Moonstone) and 1 of the respective ingot.
 
 The [Moon's Shield](https://github.com/elseytd/TheAurorian/wiki/Moon's-Shield) can also be crafted here, using a Moonstone Shield and [Moon Queen Trophy](https://github.com/elseytd/TheAurorian/wiki/Moonstone)

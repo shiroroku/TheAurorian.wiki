@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Category:Trophies*
+
 Each boss will drop a trophy on death, which is used to denote your victory over them. They are [planned to be placable](https://github.com/elseytd/TheAurorian/wiki/Unimplemented-&-Upcoming-Content) in the future.
 
 _In [my modpack](https://www.curseforge.com/minecraft/modpacks/auroras-adventurer), they can be used to generate RF_
@@ -18,4 +20,4 @@ _In [my modpack](https://www.curseforge.com/minecraft/modpacks/auroras-adventure
 
 ### Trivia
 * Each trophy stacks to 64
-* I ([vizthex](https://github.com/elseytd/TheAurorian/wiki#links)) suggested they be added on the [Discord](https://discord.com/invite/8tczsgx)
+* I ([vizthex](https://www.curseforge.com/members/vizthex/projects)) suggested they be added on the [Discord](https://discord.com/invite/8tczsgx)

@@ -1,3 +1,5 @@
+*Corresponding article on Fandom: https://aurorian.fandom.com/wiki/Version_History*
+
 _Editor's Note: Typos I've fixed will have [] around the letter(s)_
 
 All (public) builds can be downloaded on the [CurseForge page.](https://www.curseforge.com/minecraft/mc-mods/the-aurorian)
